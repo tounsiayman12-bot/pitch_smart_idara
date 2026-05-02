@@ -4,13 +4,13 @@ import SlideShell from "./SlideShell";
 
 const moats = [
   { icon: Scale, n: "01", title: "Légalité", body: "Intégration ANCE TunTrust + Loi 2000-83. Partenariat institutionnel non réplicable rapidement." },
-  { icon: Building2, n: "02", title: "Institution", body: "Ordre CEC adopte Smart Idara comme standard. 500+ cabinets captifs en un accord." },
+  { icon: Building2, n: "02", title: "Institution", body: "Ordre CEC adopte Smart Idara comme standard. " },
   { icon: Database, n: "03", title: "Data Unique", body: "Base comportementale sur administrations tunisiennes. N'existe nulle part au monde arabe. Irréplicable." },
 ];
 
 const circles = [
   { period: "M1–M3", name: "Cercle 1 · Les Pionniers", target: "20 cabinets Sfax",
-    bullets: ["WhatsApp 10 DT", "Badge Fondateur", "Kit Ambassador", "MRR 1 000 DT", "NPS > 50"] },
+    bullets: ["Badge Fondateur", "Kit Ambassador", "MRR 1 000 DT", "NPS > 50"] },
   { period: "M4–M9", name: "Cercle 2 · Les Institutionnels", target: "Ordre CEC Sfax",
     bullets: ["Pitch Ordre CEC", "Partenariat Avocats", "LinkedIn 3×/sem", "80 cabinets", "Label Startup Act"] },
   { period: "M10+", name: "Cercle 3 · Standard de marché", target: "Assureurs RCP",

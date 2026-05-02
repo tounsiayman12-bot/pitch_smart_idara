@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronLeft, ChevronRight, Download, Menu, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
 import logo from "@/assets/logo.png";
 import SlideHero from "./slides/SlideHero";
 import SlideProblem from "./slides/SlideProblem";
@@ -55,8 +55,6 @@ export default function Deck() {
       window.removeEventListener("touchend", onEnd);
     };
   }, [next, prev]);
-
-  const handleDownload = () => window.print();
 
   return (
     <div className="relative grain min-h-screen overflow-hidden">
@@ -146,14 +144,6 @@ export default function Deck() {
             <ChevronLeft className="h-5 w-5" />
           </button>
 
-          <button
-            onClick={handleDownload}
-            className="group relative flex items-center gap-2 overflow-hidden rounded-full border border-gold/30 bg-background-deep/70 px-5 py-2.5 text-xs uppercase tracking-[0.22em] text-gold-bright backdrop-blur transition-all hover:border-gold hover:shadow-glow"
-          >
-            <span className="absolute inset-0 -translate-x-full bg-gradient-gold opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
-            <Download className="relative h-3.5 w-3.5 transition group-hover:text-gold-foreground" />
-            <span className="relative transition group-hover:text-gold-foreground">Download PDF</span>
-          </button>
 
           <button
             onClick={next} disabled={i === slides.length - 1}
